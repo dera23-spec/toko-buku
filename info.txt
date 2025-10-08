@@ -1,0 +1,4 @@
+nama     :Dera Iskandar
+kelas    :x PPLG 3
+jurusan  :pengembangan perangkat lunak dan gim
+sekolah  :SMKN 1 Majalengka
